@@ -1,0 +1,6 @@
+{
+  "name": "APK Uploader to GitHub",
+  "description": "Upload Android APK files directly from your phone to a GitHub repository via the REST Contents API with streaming Base64 encoding and local upload history.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
